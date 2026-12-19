@@ -3,7 +3,7 @@
 Contributors: philliplord, sjcockell, knowledgeblog, d_swan, paulschreiber, jwenerd
 Tags: mathematics, latex, mathml, mathjax, science
 Requires at least: 6.3
-Tested up to: 7.1
+Tested up to: 7.2
 Stable tag: 1.4.1
 Requires PHP: 7.4
 License: GPLv3
