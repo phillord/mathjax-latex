@@ -5,15 +5,16 @@
 		<exclude name="Universal.Arrays.DisallowShortArraySyntax.Found" />
 	</rule>
 
-	<config name="minimum_wp_version" value="6.3" />
+	<config name="testVersion" value="7.4-"/>
+	<config name="minimum_wp_version" value="6.3"/>
 
 	<arg name="colors" />
 
 	<arg value="ps" />
 	<arg name="basepath" value="."/>
 	<arg name="parallel" value="50"/>
-	<arg name="severity" value="1"/>
 	<arg name="extensions" value="php"/>
+	<arg name="severity" value="1"/>
 	<file>.</file>
 
 	<exclude-pattern>*/node_modules/*</exclude-pattern>
