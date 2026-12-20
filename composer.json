@@ -1,20 +1,20 @@
 {
-    "name": "phillord/mathjax-latex",
-    "description": "Render LaTeX and MathML equations with MathJax.",
-    "type": "wordpress-plugin",
-    "license": "GPL-3.0-or-later",
-    "require-dev": {
-        "dealerdirect/phpcodesniffer-composer-installer": "^1.2",
-        "wp-coding-standards/wpcs": "^3.4"
+  "name": "phillord/mathjax-latex",
+  "description": "Render LaTeX and MathML equations with MathJax.",
+  "type": "wordpress-plugin",
+  "license": "GPL-3.0-or-later",
+  "require-dev": {
+    "dealerdirect/phpcodesniffer-composer-installer": "^1.2",
+    "wp-coding-standards/wpcs": "^3.4"
+  },
+  "config": {
+    "allow-plugins": {
+      "dealerdirect/phpcodesniffer-composer-installer": true
     },
-    "config": {
-        "allow-plugins": {
-            "dealerdirect/phpcodesniffer-composer-installer": true
-        },
-        "sort-packages": true
-    },
-    "scripts": {
-        "lint": "phpcs",
-        "lint:fix": "phpcbf"
-    }
+    "sort-packages": true
+  },
+  "scripts": {
+    "lint": "phpcs",
+    "lint:fix": "phpcbf"
+  }
 }
