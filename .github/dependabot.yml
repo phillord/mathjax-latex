@@ -11,6 +11,9 @@ updates:
       interval: "weekly"
     allow:
       - dependency-type: all
+    commit-message:
+      prefix: "build"
+      include: "scope"
     cooldown:
       default-days: 7
 
@@ -20,5 +23,8 @@ updates:
       interval: "weekly"
     allow:
       - dependency-type: all
+    commit-message:
+      prefix: "ci"
+      include: "scope"
     cooldown:
       default-days: 7
