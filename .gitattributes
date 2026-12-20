@@ -1,7 +1,8 @@
+/.editorconfig export-ignore
 /.gitattributes export-ignore
 /.github export-ignore
 /.gitignore export-ignore
+/README.md export-ignore
 /composer.json export-ignore
 /composer.lock export-ignore
 /phpcs.xml export-ignore
-/README.md export-ignore
